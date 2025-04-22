@@ -44,17 +44,17 @@
                 height=180
                 align="center"
                 alt="GitHub Stats"
-                src="https://github-readme-stats.vercel.app/api/?username=kamillyvm&show_icons=true&count_private=true&rank_icon=github&hide_border=true&theme=tokyonight&font=Iosevka"
+                src="https://github-readme-stats.vercel.app/api/?username=EnzoDiasDev&show_icons=true&count_private=true&rank_icon=github&hide_border=true&theme=moltack&font=Iosevka"
               />
             </a>
           </td>
           <td>
-            <a href="https://github.com/kamillyvm">
+            <a href="https://github.com/EnzoDiasDev">
               <img
                 height=180
                 align="center"
                 alt="Top Language"
-                src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamillyvm&layout=compact&hide_border=true&font=Iosevka&langs_count=16&theme=tokyonight"
+                src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnzoDiasDev&layout=compact&hide_border=true&font=Iosevka&langs_count=16&theme=moltack"
               />
             </a>
           </td>
@@ -66,12 +66,12 @@
       <table>
         <tr>
           <td>
-            <a https://github.com/kamillyvm>
+            <a href="https://github.com/EnzoDiasDev">
               <img
                 height=225
                 align="center"
                 alt="Top Language"
-                src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kamillyvm&theme=tokyonight"
+                src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EnzoDiasDev&theme=moltack"
               />
             </a>
           </td>
@@ -83,12 +83,12 @@
       <table>
         <tr>
           <td>
-            <a https://github.com/kamillyvm>
+            <a href="https://github.com/EnzoDiasDev">
               <img
                 height=154
                 align="center"
                 alt="Top Language"
-                src="https://github-readme-streak-stats.herokuapp.com?user=kamillyvm&theme=tokyonight&hide_border=true&card_width=1000"
+                src="https://github-readme-streak-stats.herokuapp.com?user=EnzoDiasDev&theme=moltack&hide_border=true&card_width=1000"
               />
             </a>
           </td>
@@ -97,16 +97,13 @@
 </div>
 
 <div align="center" style="display: inline_block"><br>
-  <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/CPP.svg" />
-  <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/JavaScript.svg" />
-  <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/HTML.svg" />
-  <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/CSS.svg" />
-  <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Bootstrap.svg" />
-  <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/PostgreSQL-Dark.svg">
-  <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Arduino.svg" />
-  <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Git.svg" />
-  <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Photoshop.svg" />
-  <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Figma-Dark.svg" />
+  <img alt="HTML" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/HTML.svg">
+  <img alt="CSS" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/CSS.svg">
+  <img alt="JavaScript" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Javascript.svg">
+  <img alt="PHP" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/PHP.svg">
+  <img alt="MySQL" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/MySQL.svg">
+  <img alt="VSCode" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/VSCode.svg">
+  <img alt="Windows" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Windows.svg">
   
 </div>
 
