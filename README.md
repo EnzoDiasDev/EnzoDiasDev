@@ -88,7 +88,7 @@
                 height=154
                 align="center"
                 alt="Top Language"
-                src="https://github-readme-streak-stats.herokuapp.com?user=EnzoDiasDev&theme=moltack&hide_border=true&card_width=1000"
+                src="https://github-readme-streak-stats.herokuapp.com?user=EnzoDiasDev&theme=moltack&hide_border=true&card_width=885"
               />
             </a>
           </td>
