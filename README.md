@@ -9,7 +9,7 @@
       <br>
 </div>
 <div align="center">
-  <p align="center"><img align="center" src="https://visit-counter.vercel.app/counter.png?page=https%3A%2F%2Fgithub.com%2FEnzoDiasDev&s=40&c=ff0033&bg=00000000&no=4&ff=digii&tb=Profile+visits%3A+&ta=" /></p> 
+  <p align="center"><img align="center" src="https://komarev.com/ghpvc/?username=EnzoDiasDev&style=for-the-bagde&color=red" /></p> 
 </div>
       
 <br>
