@@ -23,7 +23,7 @@
 </div>
 
 <div align="center" width="100%">
-  <img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&pause=1000&color=FF0033&center=true&width=435&lines=Seja+bem-vindo!!!;sou+estudante+de+engenharia+de+software;Sou+do+primeiro+semestre;Tenho+interesse+em+backend;Paran%C3%A1%2C+Brasil!"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Pixelify&pause=1000&color=FF0033&center=true&vCenter=true&width=435&lines=Seja+bem-vindo!!!;4%C2%B0+semestre+de+Engenharia+de+Software;Engenheiro+DevOps+Trainee+%7C+DB1+Group;Paran%C3%A1%2C+Brasil"/>
 </div>
 
 <br>
@@ -44,7 +44,7 @@
                 height=180
                 align="center"
                 alt="GitHub Stats"
-                src="https://github-readme-stats.vercel.app/api/?username=EnzoDiasDev&show_icons=true&count_private=true&rank_icon=github&hide_border=true&theme=moltack&font=Iosevka"
+                src="https://github-stats-extended.vercel.app/api?username=EnzoDiasDev&show_icons=true&include_all_commits=true&theme=moltack"
               />
             </a>
           </td>
@@ -54,7 +54,7 @@
                 height=180
                 align="center"
                 alt="Top Language"
-                src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnzoDiasDev&layout=compact&hide_border=true&font=Iosevka&langs_count=16&theme=moltack"
+                src="https://github-stats-extended.vercel.app/api/top-langs?username=EnzoDiasDev&layout=donut&langs_count=15&theme=moltack"
               />
             </a>
           </td>
@@ -79,33 +79,11 @@
       </table>
 </div>
 
-<div align="center">
-      <table>
-        <tr>
-          <td>
-            <a href="https://github.com/EnzoDiasDev">
-              <img
-                height=154
-                align="center"
-                alt="Top Language"
-                src="https://github-readme-streak-stats.herokuapp.com?user=EnzoDiasDev&theme=moltack&hide_border=true&card_width=885"
-              />
-            </a>
-          </td>
-        </tr>
-      </table>
-</div>
-
-<div align="center" style="display: inline_block"><br>
-  <img alt="HTML" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/HTML.svg">
-  <img alt="CSS" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/CSS.svg">
-  <img alt="JavaScript" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Javascript.svg">
-  <img alt="PHP" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/PHP.svg">
-  <img alt="MySQL" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/MySQL.svg">
-  <img alt="VSCode" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/VSCode.svg">
-  <img alt="Windows" height="40" width="40" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Windows.svg">
-  
-</div>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,docker,git,github,gitlab,githubactions,aws,bash,postgres,postman,ubuntu&theme=dark" />
+  </a>
+</p>
 
 <br>
 
