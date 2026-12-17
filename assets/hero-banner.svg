@@ -1,0 +1,152 @@
+<svg width="900" height="280" viewBox="0 0 900 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070709"/>
+      <stop offset="60%" stop-color="#0E090C"/>
+      <stop offset="100%" stop-color="#19070D"/>
+    </linearGradient>
+
+    <!-- Crimson Rising Sun gradient -->
+    <radialGradient id="sunGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF1E42"/>
+      <stop offset="65%" stop-color="#DC143C"/>
+      <stop offset="100%" stop-color="#7A061D"/>
+    </radialGradient>
+
+    <!-- Sun outer glow -->
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF0033" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#DC143C" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#DC143C" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Accent horizontal line gradient -->
+    <linearGradient id="crimsonLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF0033"/>
+      <stop offset="60%" stop-color="#DC143C" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#DC143C" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Seigaiha (Japanese wave) pattern -->
+    <pattern id="seigaiha" width="48" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="24" cy="24" r="22" fill="none" stroke="#DC143C" stroke-width="0.8" stroke-opacity="0.12"/>
+      <circle cx="24" cy="24" r="16" fill="none" stroke="#DC143C" stroke-width="0.8" stroke-opacity="0.10"/>
+      <circle cx="24" cy="24" r="10" fill="none" stroke="#DC143C" stroke-width="0.8" stroke-opacity="0.08"/>
+      <circle cx="0" cy="12" r="22" fill="none" stroke="#DC143C" stroke-width="0.8" stroke-opacity="0.12"/>
+      <circle cx="0" cy="12" r="16" fill="none" stroke="#DC143C" stroke-width="0.8" stroke-opacity="0.10"/>
+      <circle cx="48" cy="12" r="22" fill="none" stroke="#DC143C" stroke-width="0.8" stroke-opacity="0.12"/>
+      <circle cx="48" cy="12" r="16" fill="none" stroke="#DC143C" stroke-width="0.8" stroke-opacity="0.10"/>
+    </pattern>
+
+    <!-- Subtle tech grid -->
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-width="0.5" stroke-opacity="0.03"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="278" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes sunPulse {
+      0%, 100% { opacity: 0.92; }
+      50% { opacity: 1; }
+    }
+    .pulse-dot { animation: pulseDot 2.2s ease-in-out infinite; }
+    .sun-core { animation: sunPulse 4s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base canvas -->
+    <rect width="900" height="280" fill="url(#bgGrad)"/>
+    <rect width="900" height="280" fill="url(#grid)"/>
+
+    <!-- Seigaiha wave subtle texture on right half -->
+    <rect x="460" y="120" width="440" height="160" fill="url(#seigaiha)" opacity="0.85"/>
+
+    <!-- Crimson Rising Sun glow + orb -->
+    <circle cx="695" cy="140" r="155" fill="url(#sunGlow)"/>
+    <circle class="sun-core" cx="695" cy="140" r="88" fill="url(#sunGrad)"/>
+    <!-- Horizontal katana/scanline cuts across the sun -->
+    <rect x="595" y="175" width="200" height="2" fill="#0B0709" opacity="0.65"/>
+    <rect x="605" y="186" width="180" height="3" fill="#0B0709" opacity="0.75"/>
+    <rect x="615" y="199" width="160" height="4" fill="#0B0709" opacity="0.85"/>
+
+    <!-- Vertical Kanji watermark -->
+    <g fill="#FF0033" fill-opacity="0.18" font-family="'Noto Sans JP', 'Hiragino Sans', sans-serif" font-size="22" font-weight="700" text-anchor="middle">
+      <text x="852" y="62">武</text>
+      <text x="852" y="90">士</text>
+      <text x="852" y="118">道</text>
+    </g>
+
+    <!-- Sharp geometric Mount Fuji / Mountain silhouette -->
+    <path d="M 440 280 L 565 188 L 620 222 L 695 148 L 768 214 L 820 184 L 900 245 L 900 280 Z" fill="#09090B"/>
+    <path d="M 440 280 L 565 188 L 620 222 L 695 148 L 768 214 L 820 184 L 900 245" fill="none" stroke="#DC143C" stroke-width="1.4" stroke-opacity="0.6"/>
+    <!-- Snow/ridge highlight lines -->
+    <path d="M 695 148 L 675 174 L 690 169 L 703 177 L 716 168 Z" fill="#DC143C" fill-opacity="0.22"/>
+
+    <!-- Architectural Torii Gate Silhouette (Center-Right) -->
+    <g transform="translate(637, 152)">
+      <!-- Kasagi (top curved lintel) -->
+      <path d="M -8 6 Q 58 14 124 6 L 120 13 Q 58 19 -4 13 Z" fill="#08080A" stroke="#FF0033" stroke-width="1.2"/>
+      <!-- Shimaki (secondary beam) -->
+      <rect x="3" y="13" width="110" height="4" fill="#08080A"/>
+      <!-- Nuki (lower crossbeam) -->
+      <rect x="8" y="29" width="100" height="5" fill="#08080A" stroke="#DC143C" stroke-width="0.9"/>
+      <!-- Gakuzuka (center strut) -->
+      <rect x="54" y="17" width="8" height="12" fill="#DC143C"/>
+      <!-- Hashira (pillars) -->
+      <path d="M 22 16 L 29 16 L 25 128 L 16 128 Z" fill="#08080A" stroke="#DC143C" stroke-width="0.9"/>
+      <path d="M 87 16 L 94 16 L 100 128 L 91 128 Z" fill="#08080A" stroke="#DC143C" stroke-width="0.9"/>
+      <!-- Pillar bases (Kamebara) -->
+      <rect x="13" y="114" width="15" height="14" fill="#18181B" stroke="#DC143C" stroke-width="0.8"/>
+      <rect x="88" y="114" width="15" height="14" fill="#18181B" stroke="#DC143C" stroke-width="0.8"/>
+    </g>
+
+    <!-- Left Content Block -->
+    <g transform="translate(46, 46)">
+      <!-- Top Japanese Kicker -->
+      <rect x="0" y="0" width="4" height="16" fill="#FF0033"/>
+      <text x="12" y="13" fill="#FF0033" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700" letter-spacing="2">ソフトウェア工学 // DEVOPS &amp; CLOUD</text>
+
+      <!-- Main Name + Red Hanko Stamp -->
+      <text x="0" y="72" fill="#FAFAFA" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="50" font-weight="800" letter-spacing="-1">ENZO DIAS</text>
+
+      <!-- Hanko Stamp (Traditional Japanese Crimson Seal) -->
+      <g transform="translate(322, 30)">
+        <rect x="0" y="0" width="40" height="40" rx="4" fill="none" stroke="#FF0033" stroke-width="2.2"/>
+        <rect x="3" y="3" width="34" height="34" rx="2" fill="#DC143C" fill-opacity="0.16"/>
+        <text x="20" y="27" text-anchor="middle" fill="#FF0033" font-family="'Noto Sans JP', 'Hiragino Sans', serif" font-size="20" font-weight="700">炎</text>
+      </g>
+
+      <!-- Crimson Accent Rule -->
+      <rect x="0" y="90" width="360" height="2.5" fill="url(#crimsonLine)"/>
+
+      <!-- Role & Location -->
+      <text x="0" y="122" fill="#E4E4E7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="17" font-weight="600">Engenheiro DevOps Trainee <tspan fill="#FF0033">@</tspan> DB1 Group</text>
+      <text x="0" y="147" fill="#A1A1AA" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="13">5° Semestre Eng. de Software  ·  Paraná, Brasil</text>
+
+      <!-- Status HUD Pill -->
+      <g transform="translate(0, 168)">
+        <rect x="0" y="0" width="350" height="28" rx="4" fill="#141418" stroke="#27272A" stroke-width="1"/>
+        <circle class="pulse-dot" cx="16" cy="14" r="4" fill="#FF0033"/>
+        <text x="30" y="18" fill="#D4D4D8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11" letter-spacing="0.4">STATUS: BUSHIDO // BUILDING &amp; AUTOMATING</text>
+      </g>
+    </g>
+
+    <!-- HUD Corner Brackets -->
+    <path d="M 14 32 L 14 14 L 32 14" stroke="#FF0033" stroke-width="2" fill="none"/>
+    <path d="M 868 14 L 886 14 L 886 32" stroke="#FF0033" stroke-width="2" fill="none"/>
+    <path d="M 14 248 L 14 266 L 32 266" stroke="#FF0033" stroke-width="2" fill="none"/>
+    <path d="M 868 266 L 886 266 L 886 248" stroke="#FF0033" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="898" height="278" rx="12" fill="none" stroke="#DC143C" stroke-opacity="0.35" stroke-width="1.2"/>
+</svg>
