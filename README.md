@@ -5,7 +5,9 @@
 <br>
 
 <div align="center">
-  <img src="./assets/pixel-cat.gif" width="175" alt="Pixel Cat" />
+  <img src="./assets/pixel-cat.gif" height="165" alt="Pixel Cat" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./assets/rengoku-smile.gif" height="165" alt="Kyojuro Rengoku" />
 </div>
 
 <div align="center">
@@ -34,7 +36,7 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,docker,git,github,gitlab,githubactions,aws,bash,postgres,postman,ubuntu&theme=dark&perline=6" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=linux,docker,git,github,gitlab,githubactions,aws,bash,postgres,nginx,postman,ubuntu&theme=dark&perline=6" alt="Tech Stack" />
   </a>
 </div>
 
